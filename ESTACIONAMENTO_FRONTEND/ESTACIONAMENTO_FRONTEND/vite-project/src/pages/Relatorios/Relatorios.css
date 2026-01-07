@@ -1,0 +1,72 @@
+.relatorios-container {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 2rem auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.relatorios-title {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.relatorios-erro {
+  color: #ff3333;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.relatorios-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.relatorios-item {
+  background: #fff;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: background 0.2s ease;
+}
+
+.relatorios-item:hover {
+  background: #f0f8ff;
+}
+
+.relatorios-placa {
+  font-weight: bold;
+  color: #0077cc;
+  font-size: 1.1rem;
+}
+
+.relatorios-entrada,
+.relatorios-saida {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.voltar-btn {
+  display: inline-block;        
+  margin: 1.5rem auto 0 auto;   
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  width: fit-content;             
+} 
+
+.voltar-btn:hover {
+  color: #004580;
+  cursor: pointer;
+}

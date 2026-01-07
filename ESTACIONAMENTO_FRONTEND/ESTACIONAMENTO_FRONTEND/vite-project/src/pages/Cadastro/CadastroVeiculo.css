@@ -1,0 +1,63 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cadastro-veiculo-container  {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  margin: 4rem auto;
+  text-align: center;
+}
+
+.cadastro-veiculo-container h2 {
+  color: #005ca9;
+  margin-bottom: 1.5rem;
+}
+
+.cadastro-veiculo-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cadastro-veiculo-container input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.cadastro-veiculo-container button {
+  padding: 0.75rem;
+  background: #005ca9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.cadastro-veiculo-container button:hover {
+  background: #004580;
+}
+
+.mensagem {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.voltar-home-btn:hover {
+  color: #004580;
+  cursor: pointer;
+}

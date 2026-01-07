@@ -1,0 +1,98 @@
+.registro-acesso-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.registro-acesso-container h2 {
+  color: #005ca9;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.registro-acesso-container input {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+.registro-acesso-container button {
+  padding: 0.75rem 1.25rem;
+  background-color: #005ca9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.registro-acesso-container button:hover {
+  background-color: #004580;
+}
+
+.registro-acesso-container .erro {
+  color: red;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.registro-acesso-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.registro-acesso-container li {
+  background: #f4f4f4;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.registro-acesso-container li button {
+  padding: 0.5rem 1rem;
+  background-color: #d9534f;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.registro-acesso-container li button:hover {
+  background-color: #c9302c;
+}
+
+.voltar-btn {
+  display: inline-block;        
+  margin: 1.5rem auto 0 auto;   
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  width: fit-content;             
+} 
+
+.voltar-btn:hover {
+  color: #004580;
+  cursor: pointer;
+}

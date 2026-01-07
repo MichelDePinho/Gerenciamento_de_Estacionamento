@@ -1,0 +1,93 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cadastro-container {
+  background-color: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 2.5rem 2rem;
+  border-top: 4px solid #005ca9;
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.cadastro-container h1 {
+  color: #005ca9;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.cadastro-container input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border 0.3s;
+}
+
+.cadastro-container input:focus {
+  border-color: #005ca9;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 92, 169, 0.3);
+}
+
+.cadastro-container button[type='submit'] {
+  width: 100%;
+  background-color: #005ca9;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.3s;
+}
+
+.cadastro-container button[type='submit']:hover {
+  background-color: #004c8a;
+}
+
+.login-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.login-link .link-btn {
+  background: none;
+  border: none;
+  color: #005ca9;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  font-size: inherit;
+}
+
+.login-link .link-btn:hover {
+  color: #004c8a;
+}
+
+.erro {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.sucesso {
+  color: #2e7d32;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}

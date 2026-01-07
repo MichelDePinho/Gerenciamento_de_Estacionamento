@@ -1,0 +1,55 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.listar-veiculos-container {
+  background: #fff;
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.listar-veiculos-container h2 {
+  color: #005ca9;
+  margin-bottom: 1.5rem;
+}
+
+.listar-veiculos-container p {
+  color: #cc0000; /* cor para mensagem de erro */
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.listar-veiculos-container ul {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.listar-veiculos-container ul li {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.listar-veiculos-container ul li:last-child {
+  border-bottom: none;
+}
+
+.voltar-btn:hover {
+  color: #004580;
+  cursor: pointer;
+}

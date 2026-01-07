@@ -1,0 +1,105 @@
+/* Reset global */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container principal */
+.estacionamento-container {
+  background-color: #fff;
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  border-top: 4px solid #005ca9;
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Título */
+.estacionamento-container h2 {
+  color: #005ca9;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.estacionamento-container h3 {
+  color: #333;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+
+/* Informações */
+.info-box {
+  background-color: #eaf2f9;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.info-box p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+/* Lista de veículos */
+.lista-veiculos {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.lista-veiculos li {
+  background-color: #f0f8ff;
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  border-left: 4px solid #005ca9;
+}
+
+/* Botões */
+.estacionamento-container button {
+  background-color: #005ca9;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.estacionamento-container button:hover {
+  background-color: #004c8a;
+}
+
+/* Botão Voltar */
+.voltar-btn {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+/* Inputs */
+.estacionamento-container input[type='number'] {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 60px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.estacionamento-container input[type='number']:focus {
+  border-color: #005ca9;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 92, 169, 0.3);
+}
